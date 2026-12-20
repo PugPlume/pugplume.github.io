@@ -36,6 +36,8 @@ h2{font-weight:normal;font-size:1.6rem;margin:2.5rem 0 1rem}
 .profile .genre{font:.85rem var(--sans);text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin:0 0 1rem}
 .pitch{background:var(--card);border-left:3px solid var(--accent);padding:1rem 1.25rem;margin:1rem 0 0}
 .pitch strong{display:block;margin-bottom:.4rem}
+.author-link{display:inline-block;margin-top:1rem;font:600 .9rem var(--sans);color:var(--accent)}
+.author-link.soon{color:var(--muted);font-weight:normal}
 footer{margin-top:4rem;padding:2rem 0;border-top:1px solid var(--line);color:var(--muted);font:.85rem var(--sans);text-align:center}
 @media (max-width:640px){.profile{grid-template-columns:1fr}.hero h1{font-size:2rem}body{font-size:17px}}
 
