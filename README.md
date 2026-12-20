@@ -1,6 +1,6 @@
 # pugplume.github.io
 
-The PugPlume landing page, served by GitHub Pages at https://pugplume.github.io.
+The Pug de Plume landing page, served by GitHub Pages at https://pugplume.github.io.
 
 Plain HTML and CSS, no build step. Each author page is a folder with an `index.html`:
 
