@@ -1,0 +1,49 @@
+:root{--bg:#f6f1e7;--ink:#2a2420;--muted:#6b6058;--accent:#8a5a2b;--card:#fffaf2;--line:#e2d8c8;
+--serif:Georgia,"Iowan Old Style","Palatino Linotype",serif;--sans:system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 var(--serif)}
+a{color:var(--accent)}
+img{max-width:100%;height:auto;display:block}
+.wrap{max-width:980px;margin:0 auto;padding:0 1.25rem}
+header.site{padding:1rem 0;border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;align-items:center;gap:.6rem}
+header.site a{display:flex;align-items:center;gap:.6rem;text-decoration:none;color:inherit;font:600 1.05rem var(--sans);letter-spacing:.02em}
+header.site img{width:36px;height:36px}
+.hero{text-align:center;padding:3.5rem 0 2.5rem}
+.hero img.logo{width:150px;height:150px;margin:0 auto 1rem}
+.hero h1{font-size:2.6rem;margin:.2rem 0;font-weight:normal;letter-spacing:.02em}
+.hero p{color:var(--muted);margin:.3rem auto;max-width:34rem}
+h2{font-weight:normal;font-size:1.6rem;margin:2.5rem 0 1rem}
+.authors{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem}
+.author-card{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;text-decoration:none;color:inherit;display:block;transition:transform .15s}
+.author-card:hover{transform:translateY(-2px)}
+.author-card .body{padding:1rem 1.25rem 1.25rem}
+.author-card h3{margin:0;font-size:1.35rem;font-weight:normal}
+.author-card p{margin:.3rem 0 0;color:var(--muted);font-size:.95rem}
+.books{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:1.5rem}
+.book{max-width:260px}
+.book img{margin-bottom:.5rem;border-radius:4px;box-shadow:0 4px 14px rgba(0,0,0,.25);aspect-ratio:2/3;object-fit:cover;width:100%}
+.book h3{font-size:1.1rem;margin:.8rem 0 .1rem;font-weight:normal}
+.book .series{font:.8rem var(--sans);text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.book .status{font:600 .85rem var(--sans);margin-top:.3rem;color:var(--accent)}
+.book .status.soon{color:var(--muted);font-weight:normal}
+.profile{display:grid;grid-template-columns:minmax(220px,340px) 1fr;gap:2rem;align-items:start;padding:3rem 0 1rem}
+.profile img{border-radius:10px;width:100%}
+.profile h1{font-weight:normal;font-size:2.4rem;margin:0 0 .2rem}
+.profile .genre{font:.85rem var(--sans);text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin:0 0 1rem}
+.pitch{background:var(--card);border-left:3px solid var(--accent);padding:1rem 1.25rem;margin:1rem 0 0}
+.pitch strong{display:block;margin-bottom:.4rem}
+footer{margin-top:4rem;padding:2rem 0;border-top:1px solid var(--line);color:var(--muted);font:.85rem var(--sans);text-align:center}
+@media (max-width:640px){.profile{grid-template-columns:1fr}.hero h1{font-size:2rem}body{font-size:17px}}
+
+/* Delphine Ashby: candlelight and parchment */
+body.delphine{--bg:#f4ece0;--card:#fbf5ea;--accent:#9a5b2e;--line:#e4d5bf}
+body.delphine .profile h1{font-style:italic}
+
+/* Leon Kessler: hangar steel */
+body.leon{--bg:#1d1f21;--ink:#e6e3dc;--muted:#9a9a92;--accent:#c9a84a;--card:#27292c;--line:#3a3d40;--serif:"Helvetica Neue",Arial,sans-serif}
+body.leon .profile h1{text-transform:uppercase;letter-spacing:.06em;font-weight:700;font-size:2rem}
+body.leon .genre,body.leon .book .series{font-family:ui-monospace,Menlo,Consolas,monospace}
+body.leon header.site img{filter:invert(1)}
+body.leon .pitch strong{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.9rem;letter-spacing:.03em}
