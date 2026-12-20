@@ -27,6 +27,8 @@ h2{font-weight:normal;font-size:1.6rem;margin:2.5rem 0 1rem}
 .book h3{font-size:1.1rem;margin:.8rem 0 .1rem;font-weight:normal}
 .book .series{font:.8rem var(--sans);text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
 .book .status{font:600 .85rem var(--sans);margin-top:.3rem;color:var(--accent)}
+.book .buy{display:inline-block;margin-top:.5rem;padding:.35rem .8rem;border:1px solid var(--accent);border-radius:4px;font:600 .85rem var(--sans);text-decoration:none;color:var(--accent)}
+.book .buy:hover{background:var(--accent);color:var(--bg)}
 .book .status.soon{color:var(--muted);font-weight:normal}
 .profile{display:grid;grid-template-columns:minmax(220px,340px) 1fr;gap:2rem;align-items:start;padding:3rem 0 1rem}
 .profile img{border-radius:10px;width:100%}
