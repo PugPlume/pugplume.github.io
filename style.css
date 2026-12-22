@@ -54,3 +54,8 @@ body.leon .pitch strong{font-family:ui-monospace,Menlo,Consolas,monospace;font-s
 .store-pick{display:block;margin-top:.6rem;font:.8rem var(--sans);color:var(--muted)}
 .store-pick select{font:inherit;color:inherit;background:transparent;border:1px solid currentColor;border-radius:4px;padding:.1rem .3rem}
 .store-pick option{background:var(--bg);color:var(--ink)}
+
+/* Blanche Morrow: a sunny 1950s parlour, slightly too bright */
+body.blanche{--bg:#fbf7ec;--card:#fffdf6;--accent:#b4232c;--line:#e9e0c9;--muted:#6f6a5c}
+body.blanche .profile h1{font-family:"Brush Script MT","Snell Roundhand",cursive;font-weight:normal;font-size:2.8rem;color:var(--accent)}
+body.blanche .pitch{border-left-color:#4f9e8f}
