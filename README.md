@@ -8,6 +8,7 @@ Plain HTML and CSS, no build step. Each author page is a folder with an `index.h
 - `/delphine-ashby/` (old `/adelphine/` redirects here)
 - `/leon-kessler/`
 - `/blanche-morrow/`
+- `/barnaby-thrupp/`
 
 Shared styles live in `style.css`; images in `images/`. `.nojekyll` tells Pages to serve the files as they are.
 
