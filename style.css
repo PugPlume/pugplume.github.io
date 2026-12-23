@@ -65,3 +65,20 @@ body.barnaby{--bg:#f3ead6;--card:#faf4e4;--accent:#2f5a43;--line:#ddcfae;--muted
 body.barnaby .profile h1{font-variant:small-caps;letter-spacing:.04em}
 body.barnaby .pitch{border-left-color:#a7782c}
 .subtitle{color:var(--muted);margin-top:-.5rem}
+
+/* Free short stories: one page per story, under the author's folder */
+.story{max-width:38rem;margin:0 auto;padding:3rem 0 1rem}
+.story .kicker{font:.8rem var(--sans);text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin:0}
+.story h1{font-weight:normal;font-size:2.4rem;line-height:1.2;margin:.3rem 0 .2rem}
+.story .byline{font-style:italic;color:var(--muted);margin:0 0 2rem}
+.story p{margin:0 0 1.1rem}
+.story .story-note{font-style:italic;color:var(--muted);border-left:3px solid var(--accent);padding-left:1rem;margin-bottom:2rem}
+.story hr{border:0;text-align:center;margin:2.2rem 0}
+.story hr::after{content:"⁂";color:var(--muted);font-size:1.2rem}
+.story .story-end{color:var(--muted)}
+.story-back{max-width:38rem;margin:1rem auto 0;font:600 .9rem var(--sans)}
+.free-read{display:block;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1.1rem 1.3rem;text-decoration:none;color:inherit;max-width:38rem}
+.free-read:hover{border-color:var(--accent)}
+.free-read .kicker{font:.75rem var(--sans);text-transform:uppercase;letter-spacing:.1em;color:var(--accent)}
+.free-read h3{font-weight:normal;font-size:1.3rem;margin:.2rem 0 .3rem}
+.free-read p{margin:0;color:var(--muted)}
