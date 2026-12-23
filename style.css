@@ -82,3 +82,7 @@ body.barnaby .pitch{border-left-color:#a7782c}
 .free-read .kicker{font:.75rem var(--sans);text-transform:uppercase;letter-spacing:.1em;color:var(--accent)}
 .free-read h3{font-weight:normal;font-size:1.3rem;margin:.2rem 0 .3rem}
 .free-read p{margin:0;color:var(--muted)}
+.story .story-epigraph{margin:0 0 2rem;padding:.9rem 1.1rem;background:var(--card);border:1px solid var(--line);border-radius:6px}
+.story .story-epigraph p{margin:0}
+.story .story-epigraph p+p{margin-top:.4rem;font:.75rem var(--sans);text-transform:uppercase;letter-spacing:.1em;color:var(--muted)}
+.story code{font:.85em ui-monospace,Menlo,Consolas,monospace}

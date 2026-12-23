@@ -7,6 +7,7 @@ Writes AUTHOR-SLUG/<story-slug>/index.html. The Markdown is kept simple:
   # Title
   *by Author Name*
   *An italic opening note from the author.*   (optional, shown as a side note)
+  > quoted lines, with `code`                 (an epigraph; a last short line is its source)
   paragraphs with *italic* and **bold**
   ---                                          (section break)
   the paragraph after the last --- is the closing note about the book
@@ -22,9 +23,19 @@ def quotes(t):
 
 def inline(t):
     t = html.escape(t, quote=False)
+    codes = []
+    t = re.sub(r"`([^`]+)`", lambda m: codes.append(m.group(1)) or f"\x00{len(codes)-1}\x00", t)
     t = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", t)
     t = re.sub(r"\*([^*]+)\*", r"<em>\1</em>", t)
-    return quotes(t)
+    t = quotes(t)
+    return re.sub(r"\x00(\d+)\x00", lambda m: f"<code>{codes[int(m.group(1))]}</code>", t)
+
+
+def blockquote(b):
+    lines = [re.sub(r"^>\s?", "", l) for l in b.splitlines()]
+    paras = [p.strip() for p in "\n".join(lines).split("\n\n") if p.strip()]
+    inner = "".join(f"<p>{inline(p)}</p>" for p in paras)
+    return f'    <blockquote class="story-epigraph">{inner}</blockquote>'
 
 
 def slugify(s):
@@ -40,7 +51,9 @@ def main(src, author_slug, body_class):
         out.append(f'    <p class="story-note">{inline(blocks.pop(0)[1:-1])}</p>')
     last_break = max(i for i, b in enumerate(blocks) if b == "---")
     for i, b in enumerate(blocks):
-        if b == "---":
+        if b.startswith(">"):
+            out.append(blockquote(b))
+        elif b == "---":
             out.append("    <hr>")
         elif i > last_break:
             out.append(f'    <p class="story-end">{inline(b)}</p>')
