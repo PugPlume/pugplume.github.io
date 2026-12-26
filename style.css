@@ -15,7 +15,7 @@ header.site img{width:36px;height:36px}
 .hero h1{font-size:2.6rem;margin:.2rem 0;font-weight:normal;letter-spacing:.02em}
 .hero p{color:var(--muted);margin:.3rem auto;max-width:34rem}
 h2{font-weight:normal;font-size:1.6rem;margin:2.5rem 0 1rem}
-.authors{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.5rem}
+.authors{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:1.25rem}
 .author-card{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;text-decoration:none;color:inherit;display:block;transition:transform .15s}
 .author-card:hover{transform:translateY(-2px)}
 .author-card .body{padding:1rem 1.25rem 1.25rem}
@@ -64,6 +64,11 @@ body.blanche .pitch{border-left-color:#4f9e8f}
 body.barnaby{--bg:#f3ead6;--card:#faf4e4;--accent:#2f5a43;--line:#ddcfae;--muted:#6a604c}
 body.barnaby .profile h1{font-variant:small-caps;letter-spacing:.04em}
 body.barnaby .pitch{border-left-color:#a7782c}
+/* Dulcie Plumb: a farmhouse kitchen, green enamel and yellow curtains */
+body.dulcie{--bg:#f8f2de;--card:#fffaea;--accent:#2f6b4a;--line:#e3dabb;--muted:#686350}
+body.dulcie .profile h1{color:#234a38}
+body.dulcie .pitch{border-left-color:#eeb62f}
+
 .subtitle{color:var(--muted);margin-top:-.5rem}
 
 /* Free short stories: one page per story, under the author's folder */
